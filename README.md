@@ -8,7 +8,7 @@ I design, build and operate AI systems end to end: LLM apps, RAG chatbots, AI ag
 
 | Product | What it does |
 |---|---|
-| **Real-time interview assistant** ([mensetsu-kanpe.com](https://mensetsu-kanpe.com)) | Listens to an online interview and shows answer points on screen. Median 1.13 s from end of speech to display; audio never reaches our servers. Paid subscription with Stripe. |
+| **Real-time interview assistant** | Listens to an online interview and shows answer points on screen. Median 1.13 s from end of speech to display; audio never reaches our servers. Paid subscription with Stripe. |
 | **Cuevane** ([cuevane.com](https://cuevane.com)) | Real-time sales-call assistant that answers only from the seller's own materials, with sources. |
 | **Pentra** ([pentra.jp](https://www.pentra.jp)) | AI SEO media platform: topic selection → writing → duplicate/claim checks → publishing → ranking measurement, running daily on live sites. |
 | **Automated fact-checking engine** | Quotes and figures are matched against primary sources by code; a second AI reviews as devil's advocate. Caught 92% (347 of 378) of deliberately planted errors. |
@@ -37,8 +37,8 @@ I design, build and operate AI systems end to end: LLM apps, RAG chatbots, AI ag
 
 ## Background
 
-Founder & CEO, GlobeZenith OÜ (2024–) · Marketing, ClickOut Media (2024–2025) · General Manager, DH English Academy, Cebu (2025–) · Representative Director, TTEPU Inc. (2025–) · Editor-in-Chief, Web3 media (2022–2024)
+Founder & CEO, GlobeZenith OÜ (2024–) · General Manager, DH English Academy, Cebu (2025–) · Representative Director, TTEPU Inc. (2025–) · Earlier: web media and digital marketing
 
-English · Japanese (native) · Chinese (conversational)
+English · Japanese (native)
 
 📫 [globezenith.net](https://www.globezenith.net/en/)
